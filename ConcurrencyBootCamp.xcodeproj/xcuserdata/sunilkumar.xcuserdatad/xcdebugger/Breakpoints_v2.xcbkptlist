@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "E7648FC0-34CF-47CF-91D9-1E86525ABFFC"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "DDAD9F27-A9F4-4764-B52D-368F9A1C6FEC"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "ConcurrencyBootCamp/AsyncLetBootCamp.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "18"
+            endingLineNumber = "18"
+            landmarkName = "fetchImage1()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "A35115DC-4B87-451D-B6F3-A5D4701CDD4D"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "ConcurrencyBootCamp/AsyncLetBootCamp.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "14"
+            endingLineNumber = "14"
+            landmarkName = "fetchImage1()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "A35115DC-4B87-451D-B6F3-A5D4701CDD4D - 90d9d59763d7905b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for ConcurrencyBootCamp.AsyncLetBootCampVM.fetchImage1() async throws -&gt; __C.UIImage"
+                  moduleName = "ConcurrencyBootCamp.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sunilkumar/Desktop/Sunil&apos;s%20info/MyProjects/ConcurrencyBootCamp/ConcurrencyBootCamp/AsyncLetBootCamp.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "16"
+                  endingLineNumber = "16">
+               </Location>
+               <Location
+                  uuid = "A35115DC-4B87-451D-B6F3-A5D4701CDD4D - 9c97517dd9bf3ba0"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) await resume partial function for ConcurrencyBootCamp.AsyncLetBootCampVM.fetchImage1() async throws -&gt; __C.UIImage"
+                  moduleName = "ConcurrencyBootCamp.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sunilkumar/Desktop/Sunil&apos;s%20info/MyProjects/ConcurrencyBootCamp/ConcurrencyBootCamp/AsyncLetBootCamp.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "13"
+                  endingLineNumber = "13">
+               </Location>
+               <Location
+                  uuid = "A35115DC-4B87-451D-B6F3-A5D4701CDD4D - 9c97517dd9bf3b0f"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) await resume partial function for ConcurrencyBootCamp.AsyncLetBootCampVM.fetchImage1() async throws -&gt; __C.UIImage"
+                  moduleName = "ConcurrencyBootCamp.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sunilkumar/Desktop/Sunil&apos;s%20info/MyProjects/ConcurrencyBootCamp/ConcurrencyBootCamp/AsyncLetBootCamp.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "16"
+                  endingLineNumber = "16">
+               </Location>
+               <Location
+                  uuid = "A35115DC-4B87-451D-B6F3-A5D4701CDD4D - 2734f8b407b054f6"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for ConcurrencyBootCamp.AsyncLetBootCampVM.fetchImage1() async throws -&gt; __C.UIImage"
+                  moduleName = "ConcurrencyBootCamp.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sunilkumar/Desktop/Sunil&apos;s%20info/MyProjects/ConcurrencyBootCamp/ConcurrencyBootCamp/AsyncLetBootCamp.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "13"
+                  endingLineNumber = "13">
+               </Location>
+               <Location
+                  uuid = "A35115DC-4B87-451D-B6F3-A5D4701CDD4D - 2734f8b407b05459"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for ConcurrencyBootCamp.AsyncLetBootCampVM.fetchImage1() async throws -&gt; __C.UIImage"
+                  moduleName = "ConcurrencyBootCamp.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sunilkumar/Desktop/Sunil&apos;s%20info/MyProjects/ConcurrencyBootCamp/ConcurrencyBootCamp/AsyncLetBootCamp.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "16"
+                  endingLineNumber = "16">
+               </Location>
+               <Location
+                  uuid = "A35115DC-4B87-451D-B6F3-A5D4701CDD4D - 1428944799dbaf7"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) suspend resume partial function for ConcurrencyBootCamp.AsyncLetBootCampVM.fetchImage1() async throws -&gt; __C.UIImage"
+                  moduleName = "ConcurrencyBootCamp.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sunilkumar/Desktop/Sunil&apos;s%20info/MyProjects/ConcurrencyBootCamp/ConcurrencyBootCamp/AsyncLetBootCamp.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "13"
+                  endingLineNumber = "13">
+               </Location>
+               <Location
+                  uuid = "A35115DC-4B87-451D-B6F3-A5D4701CDD4D - 1428944799dba58"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) suspend resume partial function for ConcurrencyBootCamp.AsyncLetBootCampVM.fetchImage1() async throws -&gt; __C.UIImage"
+                  moduleName = "ConcurrencyBootCamp.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sunilkumar/Desktop/Sunil&apos;s%20info/MyProjects/ConcurrencyBootCamp/ConcurrencyBootCamp/AsyncLetBootCamp.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "16"
+                  endingLineNumber = "16">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "DEF5A112-BBD6-47DB-A971-150C4178AC6E"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "ConcurrencyBootCamp/AsyncLetBootCamp.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "16"
+            endingLineNumber = "16"
+            landmarkName = "fetchImage1()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "DEF5A112-BBD6-47DB-A971-150C4178AC6E - 90d9d59763d7905b"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(1) suspend resume partial function for ConcurrencyBootCamp.AsyncLetBootCampVM.fetchImage1() async throws -&gt; __C.UIImage"
+                  moduleName = "ConcurrencyBootCamp.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sunilkumar/Desktop/Sunil&apos;s%20info/MyProjects/ConcurrencyBootCamp/ConcurrencyBootCamp/AsyncLetBootCamp.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "16"
+                  endingLineNumber = "16">
+               </Location>
+               <Location
+                  uuid = "DEF5A112-BBD6-47DB-A971-150C4178AC6E - 9c97517dd9bf3ba0"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) await resume partial function for ConcurrencyBootCamp.AsyncLetBootCampVM.fetchImage1() async throws -&gt; __C.UIImage"
+                  moduleName = "ConcurrencyBootCamp.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sunilkumar/Desktop/Sunil&apos;s%20info/MyProjects/ConcurrencyBootCamp/ConcurrencyBootCamp/AsyncLetBootCamp.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "13"
+                  endingLineNumber = "13">
+               </Location>
+               <Location
+                  uuid = "DEF5A112-BBD6-47DB-A971-150C4178AC6E - 9c97517dd9bf3b0f"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(2) await resume partial function for ConcurrencyBootCamp.AsyncLetBootCampVM.fetchImage1() async throws -&gt; __C.UIImage"
+                  moduleName = "ConcurrencyBootCamp.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sunilkumar/Desktop/Sunil&apos;s%20info/MyProjects/ConcurrencyBootCamp/ConcurrencyBootCamp/AsyncLetBootCamp.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "16"
+                  endingLineNumber = "16">
+               </Location>
+               <Location
+                  uuid = "DEF5A112-BBD6-47DB-A971-150C4178AC6E - 2734f8b407b054f6"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for ConcurrencyBootCamp.AsyncLetBootCampVM.fetchImage1() async throws -&gt; __C.UIImage"
+                  moduleName = "ConcurrencyBootCamp.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sunilkumar/Desktop/Sunil&apos;s%20info/MyProjects/ConcurrencyBootCamp/ConcurrencyBootCamp/AsyncLetBootCamp.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "13"
+                  endingLineNumber = "13">
+               </Location>
+               <Location
+                  uuid = "DEF5A112-BBD6-47DB-A971-150C4178AC6E - 2734f8b407b05459"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(3) suspend resume partial function for ConcurrencyBootCamp.AsyncLetBootCampVM.fetchImage1() async throws -&gt; __C.UIImage"
+                  moduleName = "ConcurrencyBootCamp.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sunilkumar/Desktop/Sunil&apos;s%20info/MyProjects/ConcurrencyBootCamp/ConcurrencyBootCamp/AsyncLetBootCamp.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "16"
+                  endingLineNumber = "16">
+               </Location>
+               <Location
+                  uuid = "DEF5A112-BBD6-47DB-A971-150C4178AC6E - 1428944799dbaf7"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) suspend resume partial function for ConcurrencyBootCamp.AsyncLetBootCampVM.fetchImage1() async throws -&gt; __C.UIImage"
+                  moduleName = "ConcurrencyBootCamp.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sunilkumar/Desktop/Sunil&apos;s%20info/MyProjects/ConcurrencyBootCamp/ConcurrencyBootCamp/AsyncLetBootCamp.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "13"
+                  endingLineNumber = "13">
+               </Location>
+               <Location
+                  uuid = "DEF5A112-BBD6-47DB-A971-150C4178AC6E - 1428944799dba58"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) suspend resume partial function for ConcurrencyBootCamp.AsyncLetBootCampVM.fetchImage1() async throws -&gt; __C.UIImage"
+                  moduleName = "ConcurrencyBootCamp.debug.dylib"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/sunilkumar/Desktop/Sunil&apos;s%20info/MyProjects/ConcurrencyBootCamp/ConcurrencyBootCamp/AsyncLetBootCamp.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "16"
+                  endingLineNumber = "16">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

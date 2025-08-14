@@ -11,7 +11,7 @@ import SwiftUI
 struct ConcurrencyBootCampApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+          ViewA()
         }
     }
 }
